@@ -2,7 +2,7 @@
 name = "Character Providers"
 handle = "character_providers"
 description = "Adds import support for a few common character/lorebook hosts"
-tags = []
+tags = ["utility", "import", "chub", "botbooru"]
 author = "crux"
 version = "0.1.0"
 # The plugin API this is built for, which is the version of `lorealm-plugin` in
