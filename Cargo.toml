@@ -10,5 +10,5 @@ crate-type = ["cdylib"]
 
 [dependencies]
 idna_adapter = "1.2.2"
-lorealm-plugin = "0.2.0"
+lorealm-plugin = "0.3.0"
 url = "2.5.9"
