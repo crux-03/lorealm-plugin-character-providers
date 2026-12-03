@@ -4,7 +4,7 @@ handle = "character_providers"
 description = "Adds import support for a few common character/lorebook hosts"
 tags = ["utility", "import", "chub", "botbooru"]
 author = "crux"
-version = "0.1.1"
+version = "0.1.2"
 # The plugin API this is built for, which is the version of `lorealm-plugin` in
 # Cargo.toml. A server only runs plugins built for its own.
 api = "0.3.0"
